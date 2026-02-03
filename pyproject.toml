@@ -1,0 +1,13 @@
+[project]
+name = "projeto-teste"
+version = "0.1.0"
+description = "Projeto teste em Python"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+projeto-teste = "projeto_teste.main:cli"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
