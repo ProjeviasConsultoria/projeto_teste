@@ -1,0 +1,24 @@
+listen_addresses: "0.0.0.0:10000"
+
+cache: disable
+
+cors: true
+
+postgres:
+  connection_string: ${DATABASE_URL}
+  default_srid: 4326
+  auto_bounds: quick
+
+  auto_publish:
+    from_schemas:
+      - projetos
+
+    tables:
+      source_id_format: "{table}"
+      id_columns:
+        - id
+      buffer: 64
+      extent: 4096
+      clip_geom: true
+
+    functions: false
